@@ -52,7 +52,7 @@ Proje **Python 3.13** ortamında geliştirilmiştir. Temiz bir sanal ortamda kur
 
 ```bash
 # 1. Depoyu klonlayın
-git clone [https://github.com/DataQueens-FET445/Medical-Appointment-No-Shows.git](https://github.com/DataQueens-FET445/Medical-Appointment-No-Shows.git)
+git clone https://github.com/DataQueens-FET445/Medical-Appointment-No-Shows.git
 cd Medical-Appointment-No-Shows
 
 # 2. Sanal ortam oluşturun ve etkinleştirin
